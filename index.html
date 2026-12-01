@@ -264,6 +264,13 @@
       /* Bibliografía */
       .biblio li{margin-bottom:12px;overflow-wrap:break-word}
 
+      /* Glosario */
+      .glosario{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 26px;margin:0}
+      .g-item{border-bottom:1px dashed var(--borde);padding:9px 0}
+      .g-item dt{font-family:"Baloo 2",sans-serif;font-weight:700;font-size:1.05rem;color:var(--morado-oscuro)}
+      .g-item dd{margin:2px 0 0;color:var(--texto)}
+      @media (max-width:560px){.glosario{grid-template-columns:1fr}}
+
       footer.site{
         margin-top:44px;background:var(--morado-oscuro);color:#e9e2f9;padding:30px 0 38px;
       }
@@ -321,6 +328,7 @@
           <button type="button" data-ir="mitos">Mitos y realidades</button>
           <button type="button" data-ir="faq">Preguntas frecuentes</button>
           <button type="button" data-ir="ayuda" class="ayuda-btn">¿Dónde recibo ayuda?</button>
+          <button type="button" data-ir="glosario">Glosario y bibliografía</button>
         </nav>
       </div>
     </header>
@@ -1527,6 +1535,100 @@
 
         <div class="pie-nav">
           <button class="btn btn-claro" type="button" data-ir="faq">← Anterior: Preguntas frecuentes</button>
+          <button class="btn btn-morado" type="button" data-ir="glosario">Siguiente: Glosario y bibliografía →</button>
+        </div>
+      </section>
+
+      <!-- ================= GLOSARIO Y BIBLIOGRAFÍA ================= -->
+      <section class="view" id="v-glosario" aria-labelledby="t-glosario">
+        <div class="sec-head">
+          <span class="kicker">Apartado final · Para consultar</span>
+          <h2 id="t-glosario">Glosario y bibliografía</h2>
+          <p>¿Te encontraste en la página alguna palabra de salud que no conoces? Aquí están los términos médicos y de salud que aparecen en los temas, explicados con palabras sencillas. Y al final, todas las fuentes de la página en formato <strong>Vancouver</strong>, el formato que se usa en las ciencias de la salud.</p>
+        </div>
+
+        <div class="card">
+          <h3>📖 Glosario de términos</h3>
+          <dl class="glosario">
+            <div class="g-item"><dt>Acné</dt><dd>Granitos que salen en la cara, la espalda o el pecho cuando la piel produce más grasa durante la pubertad.</dd></div>
+            <div class="g-item"><dt>Anticoncepción de emergencia</dt><dd>Método que se usa después de una relación sexual sin protección para evitar un embarazo. Funciona mejor cuanto antes se use, dentro de los 5 días siguientes, y no interrumpe un embarazo que ya existe.</dd></div>
+            <div class="g-item"><dt>Carga viral</dt><dd>Cantidad de VIH que hay en la sangre de una persona; se mide con un análisis de laboratorio.</dd></div>
+            <div class="g-item"><dt>Ciclo menstrual</dt><dd>Tiempo que pasa entre el primer día de una menstruación y el primer día de la siguiente. Suele durar entre 21 y 35 días.</dd></div>
+            <div class="g-item"><dt>Clamidia</dt><dd>Infección de transmisión sexual causada por una bacteria. Muchas veces no da síntomas y se trata con antibióticos recetados por personal de salud.</dd></div>
+            <div class="g-item"><dt>Clítoris</dt><dd>Parte externa y muy sensible de la vulva, ubicada en su parte superior.</dd></div>
+            <div class="g-item"><dt>Conductos deferentes</dt><dd>Tubos que transportan los espermatozoides desde los testículos.</dd></div>
+            <div class="g-item"><dt>DIU (dispositivo intrauterino)</dt><dd>Aparato pequeño que un profesional de salud coloca dentro del útero para evitar embarazos. Puede durar varios años; los hay de cobre y hormonales.</dd></div>
+            <div class="g-item"><dt>Endometrio</dt><dd>Capa interna del útero que se engrosa en cada ciclo para prepararse ante un posible embarazo. Si no hay embarazo, se desprende y sale como la menstruación.</dd></div>
+            <div class="g-item"><dt>Escroto</dt><dd>Bolsa de piel que cubre y protege los testículos y regula su temperatura.</dd></div>
+            <div class="g-item"><dt>Espermatozoide</dt><dd>Célula reproductora masculina. Se produce en los testículos.</dd></div>
+            <div class="g-item"><dt>Estrógeno</dt><dd>Hormona que producen principalmente los ovarios. Participa en los cambios de la pubertad y en el ciclo menstrual.</dd></div>
+            <div class="g-item"><dt>Eyaculación</dt><dd>Salida del semen por el pene.</dd></div>
+            <div class="g-item"><dt>Fecundación</dt><dd>Unión de un óvulo con un espermatozoide. A partir de esa unión puede comenzar un embarazo.</dd></div>
+            <div class="g-item"><dt>Flujo vaginal</dt><dd>Secreción normal de la vagina que la mantiene lubricada, limpia y protegida contra infecciones.</dd></div>
+            <div class="g-item"><dt>Gonorrea</dt><dd>Infección de transmisión sexual causada por una bacteria. Se trata con antibióticos recetados por personal de salud.</dd></div>
+            <div class="g-item"><dt>Herpes genital</dt><dd>Infección de transmisión sexual causada por un virus que puede provocar llagas dolorosas. No tiene cura, pero sí tratamiento para controlar los brotes.</dd></div>
+            <div class="g-item"><dt>Hormona</dt><dd>Sustancia mensajera que viaja por la sangre y regula funciones del cuerpo, como la pubertad y el ciclo menstrual.</dd></div>
+            <div class="g-item"><dt>Implante subdérmico</dt><dd>Varilla pequeña y flexible que se coloca bajo la piel del brazo y libera hormonas que evitan embarazos durante varios años.</dd></div>
+            <div class="g-item"><dt>ITS (infección de transmisión sexual)</dt><dd>Infección que se transmite principalmente por contacto sexual sin protección. Algunas no presentan síntomas.</dd></div>
+            <div class="g-item"><dt>Levonorgestrel</dt><dd>Hormona utilizada en algunos métodos anticonceptivos, como la píldora de emergencia y algunos DIU hormonales.</dd></div>
+            <div class="g-item"><dt>Menarquia</dt><dd>Nombre que recibe la primera menstruación.</dd></div>
+            <div class="g-item"><dt>Menstruación</dt><dd>Sangrado que sale por la vagina cuando el endometrio se desprende. También se le conoce como regla o periodo.</dd></div>
+            <div class="g-item"><dt>Óvulo</dt><dd>Célula reproductora femenina. Se produce en los ovarios.</dd></div>
+            <div class="g-item"><dt>Ovarios</dt><dd>Órganos del aparato reproductor femenino donde se producen los óvulos y hormonas como el estrógeno y la progesterona.</dd></div>
+            <div class="g-item"><dt>Ovulación</dt><dd>Momento del ciclo menstrual en el que un ovario libera un óvulo; ocurre más o menos a mitad del ciclo.</dd></div>
+            <div class="g-item"><dt>Pene</dt><dd>Órgano reproductor externo masculino. Por la uretra que lo recorre salen la orina y el semen, nunca al mismo tiempo.</dd></div>
+            <div class="g-item"><dt>PEP (profilaxis posexposición)</dt><dd>Tratamiento que se toma después de una posible exposición al VIH para reducir el riesgo de infección. Debe iniciarse lo antes posible, dentro de las primeras 72 horas.</dd></div>
+            <div class="g-item"><dt>PrEP (profilaxis preexposición)</dt><dd>Medicamento que toma una persona que no tiene VIH para reducir el riesgo de adquirirlo.</dd></div>
+            <div class="g-item"><dt>Prepucio</dt><dd>Piel que cubre la punta del pene.</dd></div>
+            <div class="g-item"><dt>Progesterona</dt><dd>Hormona que producen los ovarios. Prepara el endometrio en cada ciclo menstrual.</dd></div>
+            <div class="g-item"><dt>Próstata</dt><dd>Glándula masculina que produce parte del líquido que forma el semen.</dd></div>
+            <div class="g-item"><dt>Pubertad</dt><dd>Etapa de la vida en la que el cuerpo crece y madura, y se desarrolla la capacidad reproductora.</dd></div>
+            <div class="g-item"><dt>Semen</dt><dd>Líquido que sale del pene durante la eyaculación y que contiene los espermatozoides.</dd></div>
+            <div class="g-item"><dt>Sífilis</dt><dd>Infección de transmisión sexual causada por una bacteria. Avanza por etapas y se trata con antibióticos recetados por personal de salud.</dd></div>
+            <div class="g-item"><dt>Síntoma</dt><dd>Señal que se siente o se nota en el cuerpo cuando algo no está bien, como dolor, comezón, ardor o fiebre.</dd></div>
+            <div class="g-item"><dt>Testículos</dt><dd>Órganos masculinos donde se producen los espermatozoides y la hormona testosterona. Están dentro del escroto.</dd></div>
+            <div class="g-item"><dt>Testosterona</dt><dd>Hormona que producen principalmente los testículos. Participa en los cambios de la pubertad, como el cambio de voz y el crecimiento de vello.</dd></div>
+            <div class="g-item"><dt>Trompas de Falopio</dt><dd>Tubos que conectan los ovarios con el útero. En ellas suele ocurrir la fecundación.</dd></div>
+            <div class="g-item"><dt>Uretra</dt><dd>Conducto por donde sale la orina. En el cuerpo femenino es una abertura distinta de la vagina; en el pene, también es la vía por donde sale el semen.</dd></div>
+            <div class="g-item"><dt>Útero (matriz)</dt><dd>Órgano muscular del aparato reproductor femenino donde, en caso de embarazo, se desarrolla el bebé.</dd></div>
+            <div class="g-item"><dt>Vagina</dt><dd>Conducto elástico que comunica la vulva con el útero. Por ahí salen la menstruación y el flujo vaginal.</dd></div>
+            <div class="g-item"><dt>Vesículas seminales</dt><dd>Glándulas masculinas que producen parte del líquido que forma el semen.</dd></div>
+            <div class="g-item"><dt>VIH y sida</dt><dd>El VIH es el virus de inmunodeficiencia humana, que ataca las defensas del cuerpo. El sida es la etapa avanzada de la infección por VIH cuando no se recibe tratamiento.</dd></div>
+            <div class="g-item"><dt>VPH (virus del papiloma humano)</dt><dd>Virus de transmisión sexual muy frecuente. Algunos de sus tipos pueden causar cáncer, y existe una vacuna para prevenirlo.</dd></div>
+            <div class="g-item"><dt>Vulva</dt><dd>Parte externa de los genitales femeninos. Incluye los labios mayores y menores, el clítoris y las aberturas de la uretra y la vagina.</dd></div>
+          </dl>
+        </div>
+
+        <div class="card tinte-lila" style="margin-top:16px">
+          <h3>📚 Bibliografía (formato Vancouver)</h3>
+          <p>Las mismas fuentes oficiales utilizadas en toda la página, ahora en formato Vancouver: referencias numeradas con autor, título, lugar, editorial, año y enlace directo a la fuente.</p>
+          <ol class="biblio">
+            <li>Comisión Nacional de los Derechos Humanos. Cartilla de Derechos Sexuales de Adolescentes y Jóvenes [Internet]. México: CNDH; 2016 [citado 1 dic 2026]. Disponible en: <a href="https://appweb.cndh.org.mx/biblioteca/archivos/pdfs/Cartilla-Derechos-Sexuales-Adolescentes.pdf" target="_blank" rel="noopener">https://appweb.cndh.org.mx/biblioteca/archivos/pdfs/Cartilla-Derechos-Sexuales-Adolescentes.pdf</a></li>
+            <li>Consejo Nacional de Población. Planificatel se fortalece y se convierte en la línea de atención telefónica ¡Yo Decido! [Internet]. México: Gobierno de México; s. f. [citado 1 dic 2026]. Disponible en: <a href="https://www.gob.mx/conapo/es/articulos/planificatel-se-fortalece-y-se-convierte-en-la-linea-de-atencion-telefonica-yo-decido?idiom=es" target="_blank" rel="noopener">https://www.gob.mx/conapo/es/articulos/planificatel-se-fortalece-y-se-convierte-en-la-linea-de-atencion-telefonica-yo-decido?idiom=es</a></li>
+            <li>Estrategia Nacional para la Prevención del Embarazo en Adolescentes. Estrategia Nacional para la Prevención del Embarazo en Adolescentes: Fase III. Resumen Ejecutivo [Internet]. México: ENAPEA; 2025 [citado 1 dic 2026]. Disponible en: <a href="https://enapea.segob.gob.mx/work/models/ENAPEA/Documentos/ENAPEA_FASE_III_25062025.pdf" target="_blank" rel="noopener">https://enapea.segob.gob.mx/work/models/ENAPEA/Documentos/ENAPEA_FASE_III_25062025.pdf</a></li>
+            <li>Instituto Nacional de Estadística y Geografía. Estadística de Nacimientos Registrados (ENR) 2025 [Internet]. Aguascalientes: INEGI; 2026 [citado 1 dic 2026]. Disponible en: <a href="https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/enr/ENR2025_RR.pdf" target="_blank" rel="noopener">https://inegi.org.mx/contenidos/saladeprensa/boletines/2026/enr/ENR2025_RR.pdf</a></li>
+            <li>Instituto Nacional de Salud Pública. ¿Cómo le hago? [Internet]. Cuernavaca: INSP; s. f. [citado 1 dic 2026]. Disponible en: <a href="https://comolehago.org/" target="_blank" rel="noopener">https://comolehago.org/</a></li>
+            <li>Organización Mundial de la Salud. Anticoncepción de urgencia [Internet]. Ginebra: OMS; 2021 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/emergency-contraception/" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/emergency-contraception/</a></li>
+            <li>Organización Mundial de la Salud. Embarazo en la adolescencia [Internet]. Ginebra: OMS; 2024 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/adolescent-pregnancy" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/adolescent-pregnancy</a></li>
+            <li>Organización Mundial de la Salud. La salud de los adolescentes y los adultos jóvenes [Internet]. Ginebra: OMS; 2024 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/adolescents-health-risks-and-solutions</a></li>
+            <li>Organización Mundial de la Salud. Papilomavirus humano y cáncer [Internet]. Ginebra: OMS; 2024 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer</a></li>
+            <li>Organización Mundial de la Salud. Anticonceptivos orales [Internet]. Ginebra: OMS; 2025 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/oral-contraceptives" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/oral-contraceptives</a></li>
+            <li>Organización Mundial de la Salud. Planificación familiar/métodos anticonceptivos [Internet]. Ginebra: OMS; 2025 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/family-planning-contraception" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/family-planning-contraception</a></li>
+            <li>Organización Mundial de la Salud. Preservativos [Internet]. Ginebra: OMS; 2025 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/condoms/" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/condoms/</a></li>
+            <li>Organización Mundial de la Salud. Dispositivos intrauterinos (DIU) [Internet]. Ginebra: OMS; 2026 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/intrauterine-devices" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/intrauterine-devices</a></li>
+            <li>Organización Mundial de la Salud. Infecciones de transmisión sexual (ITS) [Internet]. Ginebra: OMS; 2026 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)</a></li>
+            <li>Organización Mundial de la Salud. Salud menstrual [Internet]. Ginebra: OMS; 2026 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/menstrual-health" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/menstrual-health</a></li>
+            <li>Organización Mundial de la Salud. VIH y sida [Internet]. Ginebra: OMS; 2026 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/news-room/fact-sheets/detail/hiv-aids" target="_blank" rel="noopener">https://www.who.int/es/news-room/fact-sheets/detail/hiv-aids</a></li>
+            <li>Organización Mundial de la Salud. Infecciones de transmisión sexual [Internet]. Ginebra: OMS; 2020 [citado 1 dic 2026]. Disponible en: <a href="https://www.who.int/es/health-topics/sexually-transmitted-infections" target="_blank" rel="noopener">https://www.who.int/es/health-topics/sexually-transmitted-infections</a></li>
+            <li>Secretaría de Salud, Centro Nacional para la Prevención y Control del VIH/Sida y Hepatitis. 144. Promueve el CENSIDA prevención combinada para evitar transmisión de VIH [Internet]. México: Gobierno de México; s. f. [citado 1 dic 2026]. Disponible en: <a href="http://www.gob.mx/salud/prensa/144-promueve-el-censida-prevencion-combinada-para-evitar-transmision-de-vih" target="_blank" rel="noopener">http://www.gob.mx/salud/prensa/144-promueve-el-censida-prevencion-combinada-para-evitar-transmision-de-vih</a></li>
+            <li>UNESCO, Programa Conjunto de las Naciones Unidas sobre el VIH/Sida, Fondo de Población de las Naciones Unidas, Fondo de las Naciones Unidas para la Infancia, Entidad de las Naciones Unidas para la Igualdad de Género y el Empoderamiento de las Mujeres, Organización Mundial de la Salud. Orientaciones técnicas internacionales sobre educación en sexualidad: un enfoque basado en la evidencia [Internet]. París: UNESCO; 2018 [citado 1 dic 2026]. Disponible en: <a href="https://unesdoc.unesco.org/ark:/48223/pf0000265335" target="_blank" rel="noopener">https://unesdoc.unesco.org/ark:/48223/pf0000265335</a></li>
+            <li>Fondo de las Naciones Unidas para la Infancia, UNICEF México. Cómo proteger a la niñez frente a las violencias en el ámbito digital [Internet]. México: UNICEF México; s. f. [citado 1 dic 2026]. Disponible en: <a href="https://www.unicef.org/mexico/proteger-ni%C3%B1ez-violencia-digital" target="_blank" rel="noopener">https://www.unicef.org/mexico/proteger-ni%C3%B1ez-violencia-digital</a></li>
+            <li>Fondo de las Naciones Unidas para la Infancia, UNICEF México. ¿Cómo proteger a niñas, niños y adolescentes de la violencia sexual? [Internet]. México: UNICEF México; s. f. [citado 1 dic 2026]. Disponible en: <a href="https://www.unicef.org/mexico/violencia-sexual-contra-la-infancia" target="_blank" rel="noopener">https://www.unicef.org/mexico/violencia-sexual-contra-la-infancia</a></li>
+          </ol>
+        </div>
+
+        <div class="pie-nav">
+          <button class="btn btn-claro" type="button" data-ir="ayuda">← Anterior: ¿Dónde recibo ayuda?</button>
           <button class="btn btn-morado" type="button" data-ir="inicio">Volver al inicio ↑</button>
         </div>
       </section>
@@ -1535,7 +1637,7 @@
     <footer class="site">
       <div class="wrap">
         <p style="font-family:'Baloo 2',sans-serif;font-size:1.15rem;color:#fff;margin-bottom:6px">Hablemos de Sexualidad</p>
-        <p>Página educativa elaborada como proyecto académico de la Licenciatura en Enfermería, dirigida a adolescentes de 12 a 15 años en México. Su contenido se basa exclusivamente en fuentes oficiales (OMS, OPS/OMS, UNICEF, UNESCO, Secretaría de Salud, CENSIDA, INSP, INEGI y CNDH), citadas junto a cada información y reunidas en la bibliografía del apartado de ayuda.</p>
+        <p>Página educativa elaborada como proyecto académico de la Licenciatura en Enfermería, dirigida a adolescentes de 12 a 15 años en México. Su contenido se basa exclusivamente en fuentes oficiales (OMS, OPS/OMS, UNICEF, UNESCO, Secretaría de Salud, CENSIDA, INSP, INEGI y CNDH), citadas junto a cada información y reunidas en las bibliografías de la página (APA en el apartado de ayuda y Vancouver en el apartado final, junto con el glosario).</p>
         <p><strong style="color:#fff">Aviso importante:</strong> esta página tiene fines exclusivamente educativos y <strong>no sustituye una consulta médica ni la atención de profesionales de la salud</strong>. Ante cualquier síntoma, duda o situación de riesgo, acude a un servicio de salud o llama al 9-1-1 en caso de emergencia.</p>
         <p>Tu privacidad importa: esta página no pide nombres, domicilios, teléfonos ni datos personales, y las respuestas de los cuestionarios y la encuesta no se guardan ni se envían a ningún servidor.</p>
       </div>
@@ -1546,7 +1648,7 @@
         "use strict";
 
         /* ---------- Navegación entre vistas ---------- */
-        var orden = ["inicio","cuerpo","cambios","metodos","embarazo","its","derechos","relaciones","mitos","faq","ayuda"];
+        var orden = ["inicio","cuerpo","cambios","metodos","embarazo","its","derechos","relaciones","mitos","faq","ayuda","glosario"];
         function mostrar(id){
           if(orden.indexOf(id) === -1) id = "inicio";
           document.querySelectorAll(".view").forEach(function(v){ v.classList.toggle("activa", v.id === "v-" + id); });
